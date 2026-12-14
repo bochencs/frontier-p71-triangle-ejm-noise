@@ -1,0 +1,6 @@
+Noisy numerators (000, 001, 012): 191503232 9565056 39068544 denominator: 2048000000
+Label classes: 700075 full orbits: 15418
+Maximum integer score: -635753898539401216 at 000000001111
+Copies per source: 2400
+Maximum corrected score: -3889336530103517184 at 000000001111
+PASS: strict integer inflation separation
